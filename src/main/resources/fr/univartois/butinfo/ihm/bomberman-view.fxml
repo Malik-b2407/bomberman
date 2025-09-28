@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane fx:id="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="fr.univartois.butinfo.ihm.controller.BombermanController">
+   <BorderPane>
+      <right>
+         <Label text="right" BorderPane.alignment="CENTER" />
+      </right>
+      <center>
+         <StackPane focusTraversable="true" prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+            <children>
+               <GridPane fx:id="gridIndZero" alignment="CENTER">
+               </GridPane>
+               <GridPane fx:id="gridIndOne" alignment="CENTER">
+               </GridPane>
+               <GridPane fx:id="gridIndTwo" alignment="CENTER">
+               </GridPane>
+            </children>
+         </StackPane>
+      </center>
+      <top>
+         <VBox alignment="TOP_CENTER" prefHeight="88.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+            <children>
+               <Label alignment="CENTER" contentDisplay="CENTER" text="Bomberman" textAlignment="CENTER">
+                  <font>
+                     <Font name="System Bold" size="36.0" />
+                  </font>
+               </Label>
+               <Label fx:id="subTitle" textFill="#d32c2c">
+                  <font>
+                     <Font name="System Bold" size="24.0" />
+                  </font></Label>
+               <HBox alignment="TOP_CENTER" prefHeight="100.0" prefWidth="200.0">
+                  <children>
+                     <Label text="Best Score : ">
+                        <font>
+                           <Font name="System Bold" size="13.0" />
+                        </font>
+                     </Label>
+                     <Label fx:id="bestScore">
+                        <font>
+                           <Font name="System Bold" size="13.0" />
+                        </font></Label>
+                     <Label text="Stage : ">
+                        <HBox.margin>
+                           <Insets left="20.0" />
+                        </HBox.margin>
+                        <font>
+                           <Font name="System Bold" size="13.0" />
+                        </font></Label>
+                     <Label fx:id="stage">
+                        <font>
+                           <Font name="System Bold" size="13.0" />
+                        </font></Label>
+                     <Label text="Score : ">
+                        <HBox.margin>
+                           <Insets left="20.0" />
+                        </HBox.margin>
+                        <font>
+                           <Font name="System Bold" size="13.0" />
+                        </font>
+                     </Label>
+                     <Label fx:id="score">
+                        <font>
+                           <Font name="System Bold" size="13.0" />
+                        </font></Label>
+                     <Label text="Vie restante : ">
+                        <HBox.margin>
+                           <Insets left="20.0" />
+                        </HBox.margin>
+                        <font>
+                           <Font name="System Bold" size="13.0" />
+                        </font></Label>
+                     <Label fx:id="nbLife">
+                        <font>
+                           <Font name="System Bold" size="13.0" />
+                        </font></Label>
+                  </children>
+               </HBox>
+            </children>
+         </VBox>
+      </top>
+      <left>
+         <Label text="left" BorderPane.alignment="CENTER" />
+      </left>
+      <bottom>
+         <HBox alignment="CENTER" prefHeight="61.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+            <children>
+               <VBox alignment="CENTER" prefHeight="61.0" prefWidth="99.0">
+                  <children>
+                     <Button focusTraversable="false" mnemonicParsing="false" onAction="#onClickButtonReset" prefHeight="26.0" prefWidth="75.0" text="reset" />
+                     <Button focusTraversable="false" mnemonicParsing="false" onAction="#onClickInventory" text="inventory" />
+                  </children>
+               </VBox>
+               <Button focusTraversable="false" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#onClickAroundBomb" prefHeight="30.0" prefWidth="30.0">
+                  <graphic>
+                     <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                           <Image url="@image/bomb.png" />
+                        </image>
+                     </ImageView>
+                  </graphic>
+               </Button>
+               <Button focusTraversable="false" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#onClickRowBomb" prefHeight="30.0" prefWidth="30.0">
+                  <graphic>
+                     <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                           <Image url="@image/row-bomb.png" />
+                        </image>
+                     </ImageView>
+                  </graphic>
+               </Button>
+               <Button focusTraversable="false" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#onClickColumnBomb" prefHeight="30.0" prefWidth="30.0">
+                  <graphic>
+                     <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                           <Image url="@image/column-bomb.png" />
+                        </image>
+                     </ImageView>
+                  </graphic>
+               </Button>
+               <Button focusTraversable="false" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#onClickLargeBomb" prefHeight="30.0" prefWidth="30.0">
+                  <graphic>
+                     <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                           <Image url="@image/large-bomb.png" />
+                        </image>
+                     </ImageView>
+                  </graphic>
+               </Button>
+            </children>
+            <BorderPane.margin>
+               <Insets top="10.0" />
+            </BorderPane.margin>
+         </HBox>
+      </bottom>
+   </BorderPane>
+</StackPane>
